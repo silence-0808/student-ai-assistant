@@ -1,14 +1,17 @@
 from flask import Flask, render_template, request, jsonify
 from openai import OpenAI
+from dotenv import load_dotenv
 import json
 import os
 from pypdf import PdfReader
 
 app = Flask(__name__)
 
+load_dotenv()
+
 # ================== DeepSeek ==================
 client = OpenAI(
-    api_key="sk-23e3148c790b4b5683bd426dd4757f25",
+    api_key=os.getenv("DEEPSEEK_API_KEY"),
     base_url="https://api.deepseek.com"
 )
 
