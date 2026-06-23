@@ -1,0 +1,5 @@
+uploads/
+memory.json
+__pycache__/
+*.pyc
+.env

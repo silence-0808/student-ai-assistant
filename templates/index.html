@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>大学生学习助手</title>
+    <style>
+        body { font-family: Arial; background:#f5f5f5; }
+        .container { width: 600px; margin: auto; }
+        #chatBox {
+            height: 500px;
+            overflow-y: auto;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .msg { margin: 10px 0; padding: 10px; border-radius: 10px; }
+        .user { background: #dbeafe; text-align: right; }
+        .ai { background: #eee; }
+
+        .input-area { display: flex; margin-top: 10px; }
+        input { flex: 1; padding: 10px; }
+        button { padding: 10px; }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>🎓 大学生学习助手</h1>
+
+    <!-- PDF上传 -->
+    <input type="file" id="pdfFile">
+    <button onclick="uploadPDF()">上传PDF</button>
+
+    <div id="chatBox"></div>
+
+    <div class="input-area">
+        <input id="input" placeholder="请输入问题..." />
+        <button onclick="send()">发送</button>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
